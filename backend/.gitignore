@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+
+# Runtime data (keep the folders, ignore their contents)
+storage/uploads/*
+storage/vector_store/*
+storage/documents.json
+!storage/**/.gitkeep
+
+# OS / editor
+.DS_Store
+.vscode/
